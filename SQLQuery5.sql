@@ -1,0 +1,2 @@
+ALTER TABLE person
+	ADD email VARCHAR(20) NOT NULL
